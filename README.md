@@ -65,7 +65,7 @@ Typical things you’ll want to update:
 
 - **Your name + hero section text**
 - **Projects list**
-- **Social links** (GitHub, LinkedIn, email)
+- **Social links** (GitHub, email)
 - **SEO meta title/description**
 
 ---
@@ -80,11 +80,6 @@ If you found this useful:
 
 ---
 
-## 🤝 Connect
-
-- LinkedIn: https://www.linkedin.com/in/red1-for-hek/
-
----
 
 ## 🏷️ Recommended GitHub Topics (add in repo settings)
 
